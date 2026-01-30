@@ -1,0 +1,16 @@
+{
+  "manifest_version": 3,
+  "name": "MHT CET Auto-Filler",
+  "version": "1.0",
+  "description": "Automatically fills MHT CET application forms from student data.",
+  "permissions": ["activeTab", "scripting"],
+  "action": {
+    "default_popup": "popup.html"
+  },
+  "content_scripts": [
+    {
+      "matches": ["<all_urls>"],
+      "js": ["content.js"]
+    }
+  ]
+}

@@ -1,0 +1,5 @@
+student_data.json
+*.jpg
+*.png
+*.jpeg
+__pycache__/
